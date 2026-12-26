@@ -1,6 +1,6 @@
 ============================================================
 === AITechNews Publisher v5.0 - RELIABILITY UPDATE ===
-Run time: 2026-12-25 05:12 UTC
+Run time: 2026-12-26 05:10 UTC
 Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fallback
 ============================================================
 
@@ -11,6 +11,10 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   CATEGORY: 🤖 AI (target: 5 articles)
 ============================================================
 
+  [1/5] 2026 was the year AI pace-quitting became a thing...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
+
   [1/5] In defense of OpenAI’s anti-capitalist poet AI agents...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
@@ -20,10 +24,6 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   Skipping - generation failed
 
   [1/5] Popular to-do app Things now works with ChatGPT and Claude...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/5] Sam Altman proposes a new federal agency, says AI safety ‘require...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
@@ -55,25 +55,29 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/5] Data Quality Turned Out to Be the Real Bottleneck for Enterprise ...
+  [1/5] The Cypher 2026 Talks People Still Quote, Two Months On...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/5] At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tunin...
+  [1/5] The Best Moments From the 2026 GCC Summit in Goa, in Pictures...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/5] Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 20...
+  [1/5] 1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Work...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/5] Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests T...
+  [1/5] Skyroot Expands Into Andhra with New ₹400 Cr Rocket Manufacturing...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
 ============================================================
   CATEGORY: 🛍️ Deals (target: 2 articles)
 ============================================================
+
+  [1/2] iQOO 16R India Launch: Leaked Specs, Variants And What’s Still Un...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
 
   [1/2] iPhone Duo 2 Could Get the iPhone 18 Pro’s Rear Camera Design...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
@@ -87,29 +91,29 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] LG Redesigns webOS Home for 2027 TVs With A Scrollable, Feed-Styl...
+  [1/2] Nubia Pad SE launches with 10.1″ display, 4G LTE, bundled keyboar...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Oppo Find N7 leak with bigger battery, higher price...
+  [1/2] iQOO 16R China Telecom listing confirms design, Dimensity 9500M c...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] New 13.3-inch E Ink tablet launches with 300 PPI display, Wi-Fi 7...
+  [1/2] Asus lists ROG G1000 Edition 20 gaming PC with Ryzen 9 9950X3D2, ...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Honor refreshes Win H7 2026 gaming laptop with Intel Core Ultra 7...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/2] Nothing Phone (4c) is coming December 28 with a surprisingly diff...
+  [1/2] Apple reportedly plans to launch its first smart glasses, camera-...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
 ============================================================
   CATEGORY: 💻 Software (target: 1 articles)
 ============================================================
+
+  [1/1] Google finds year-old Anacron backdoor affecting Debian, Ubuntu, ...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
 
   [1/1] Singapore healthcare data breach impacts 1.1 million people...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
@@ -123,7 +127,15 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/1] Microsoft shares mitigations for unpatched Windows SMB flaw...
+  [1/1] Dutch court halts Meta camera glasses sales over covert filming f...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
+
+  [1/1] AI agents coded most of the interface for Windows 11's Photos Gal...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
+
+  [1/1] Altman calls for federal AI regulator that could cap model intell...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
@@ -131,31 +143,19 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/1] Microsoft offers up mitigations for unpatched Windows SMB flaw...
+  [1/1] Snapdragon X2 Adreno Driver 32.0.187.1 Fixes a Local AI Slowdown ...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/1] WhatsApp is adding post-quantum encryption to protect messages...
+  [1/1] Windows 11 Photos Gallery Was Written Mostly by AI Agents, Micros...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/1] Claude Opus 5.6 holds its price but sends risky prompts to older ...
+  [1/1] Meta Glasses Banned From Sale in the Netherlands as Amsterdam Cou...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/1] Aurora Silicon Beta Puts Linux on Apple's M1 to M6 Macs and the M...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/1] Proton Translate Is a Free, Private Translator for Text, Images a...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/1] GPUScope Lets a Web Page Identify the Site or YouTube Video Open ...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/1] Hollow Knight: Silksong Gets Steelslayer, a Second Free Expansion...
+  [1/1] Fortnite Refunds Worth $48 Million Go Out to 669,977 US Players i...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
@@ -163,51 +163,63 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   CATEGORY: ₿ Crypto (target: 2 articles)
 ============================================================
 
-  [1/2] 6 of the biggest crypto security questions this year...
+  [1/2] Lido operator Launchnodes to exit Ethereum validators following s...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] AI advances put banks’ quantum security plans on a 2027 fast trac...
+  [1/2] Bitcoin went mainstream, but can it stay revolutionary?...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Butter Network urges users to revoke token approvals as exploit l...
+  [1/2] Bitcoin taps $50K, but Glassnode warns the market bottom may not ...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Bitcoin nears $50K as global tensions ease, but Christmas rally f...
+  [1/2] Here’s what happened in crypto today...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Live updates: Bitcoin fails to reach $50,000 after earlier push...
+  [1/2] Japan’s biggest power company sold its bitcoin miner business. An...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Bitcoin coils in a 'tight triangle' after its plunge from $60,000...
+  [1/2] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private ...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Experimental crypto projects are ditching decimals to let miners ...
+  [1/2] It’s time to update the store-of-value definition in the age of A...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] A proposed bitcoin quantum fix could take more than 1% of small b...
+  [1/2] Coinbase exploited for more than $80 million through deposit-proc...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Elon Musk’s Grok AI Predicts a Wild Solana Win Over Ethereum: Cou...
+  [1/2] Onyx says it stopped 99.85% of a 6 billion XCN exploit, with $29,...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Sui Group gets Nasdaq notice as SUIG shares sit below $1 minimum...
+  [1/2] Initia intends to cover losses from $3.5M exploit as its blockcha...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Stripe’s Bridge trust bank opened with a scaled-back launch, OCC ...
+  [1/2] Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports co...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Zelensky signs Ukraine crypto tax law: 18% on gains from July 202...
+  [1/2] Anthropic’s Claude AI Predicts a Monster DOGE Rally to $0.95: Cou...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
+
+  [1/2] The 10 Most-Hyped Crypto Projects of 2026...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
+
+  [1/2] The Year in AI Security 2026: The Machines Start Hacking on Their...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
+
+  [1/2] The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Co...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
@@ -215,21 +227,13 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Decrypt's Top 10 WTF Moments in Crypto and Tech 2026...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/2] The Year in Solana 2026: Faster Than Ever, Despite a Brutal Marke...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/2] The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quan...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
 ============================================================
   CATEGORY: 📱 Gadgets (target: 2 articles)
 ============================================================
+
+  [1/2] Wheel-E Podcast: Biggest electric bike-related stories of 2026...
+  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
+  Skipping - generation failed
 
   [1/2] Give your parents BLUETTI backup power this Christmas – and yours...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
@@ -243,23 +247,19 @@ Features: Dedup + Hinglish + Web Stories + Exponential Backoff + Multi-Model Fal
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Toyota’s egg-shaped minivan could be making a comeback, this time...
+  [1/2] How to watch South Africa vs England 2026 2nd Test: Free Cricket ...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] More AI data center pollution concerns — report warns 130 America...
+  [1/2] I’ve found the 18 best Apple Boxing Day deals in Australia — save...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] Quordle hints and answers for Friday, December 25 (game #1796)...
+  [1/2] The Garmin Boxing Day deals are strong at Amazon AU — save up to ...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
 
-  [1/2] NYT Connections hints and answers for Friday, December 25 (game #...
-  Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
-  Skipping - generation failed
-
-  [1/2] NYT Strands hints and answers for Friday, December 25 (game #1027...
+  [1/2] 'Our brains don’t need data centers to generate language, so what...
   Generation error: All AI models (Gemini, OpenRouter, Groq) failed or rate-limited.
   Skipping - generation failed
   ✗ History save failed: 401
